@@ -1,0 +1,21 @@
+# This repository is for public docs only.
+# Do not commit source code, app builds, configs, logs or private material.
+
+src/
+build/
+.build/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.rar
+*.7z
+*.log
+*.tmp
+*.user
+*.suo
+*.env
+system/
+config.php
